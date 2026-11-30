@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><XtraReportsLayoutSerializer PageWidth="850" PageHeight="1100"><Bands><Item1 ControlType="ReportHeaderBand" HeightF="70"><Controls><Item1 ControlType="XRLabel" Name="title" Text="REPORTE DE PRODUCCION" LocationFloat="0,0" SizeF="500,40"/></Controls></Item1></Bands></XtraReportsLayoutSerializer>
